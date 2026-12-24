@@ -1,5 +1,7 @@
 # Sturshel – a 9-inch Y4 FPV frame
 
+*August 2026*
+
 <p align="left">
   <img src="images/sturshel-1.webp" alt="Sturshel FPV frame" width="44.5%" />
   <img src="images/sturshel-2.webp" alt="Sturshel FPV frame" width="51.5%" />
