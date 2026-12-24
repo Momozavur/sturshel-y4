@@ -1,7 +1,5 @@
 # Sturshel – a 9-inch Y4 FPV frame
 
-*August 2026*
-
 <p align="left">
   <img src="images/sturshel-1.webp" alt="Sturshel FPV frame" width="44.5%" />
   <img src="images/sturshel-2.webp" alt="Sturshel FPV frame" width="51.5%" />
@@ -22,3 +20,7 @@ Built together with [Kaloyan Dimitrov](https://github.com/kaloyankdimitrov).
 ## License
 
 This project is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+---
+
+*August 2026*
